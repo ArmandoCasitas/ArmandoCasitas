@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Physics Quiz Topics A-E</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Banco interactivo de preguntas</p>
+        <h1>Topic A-E Physics Practice</h1>
+        <p class="hero__text">
+          20 preguntas por cada bloque principal. Responde, comprueba si aciertas
+          al instante y revisa la explicación cuando falles.
+        </p>
+        <div class="hero__stats" id="global-stats">
+          <div>
+            <span class="stat__label">Preguntas</span>
+            <strong id="total-questions">0</strong>
+          </div>
+          <div>
+            <span class="stat__label">Acertadas</span>
+            <strong id="correct-answers">0</strong>
+          </div>
+          <div>
+            <span class="stat__label">Progreso</span>
+            <strong id="answered-questions">0 / 0</strong>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="legend wrapper">
+        <div class="legend__item">
+          <span class="legend__dot legend__dot--correct"></span>
+          <span>Verde = respuesta correcta</span>
+        </div>
+        <div class="legend__item">
+          <span class="legend__dot legend__dot--incorrect"></span>
+          <span>Rojo = respuesta incorrecta + explicación</span>
+        </div>
+      </section>
+
+      <section class="wrapper" id="topics-container"></section>
+    </main>
+
+    <template id="question-template">
+      <article class="question-card">
+        <div class="question-card__header">
+          <span class="question-card__tag"></span>
+          <span class="question-card__number"></span>
+        </div>
+        <h3 class="question-card__prompt"></h3>
+        <div class="question-card__options"></div>
+        <button class="question-card__button" type="button">Comprobar</button>
+        <p class="question-card__feedback" aria-live="polite"></p>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
